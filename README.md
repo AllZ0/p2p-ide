@@ -1,16 +1,48 @@
-# React + Vite
+# P2P-IDE: Decentralized Collaborative Workspace 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
+![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 
-Currently, two official plugins are available:
+**[🔴 Live Demo (Click Here) -> Insert your Vercel/Netlify link here]**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+P2P-IDE is a fully decentralized, serverless collaborative coding environment running entirely in the web browser. It uses WebRTC for zero-latency code synchronization and WebAssembly to execute Node.js backend environments locally on the user's edge device. 
 
-## React Compiler
+*(Note: Replace the image link below with a GIF of your project working)*
+![P2P-IDE Demo](https://via.placeholder.com/800x400.png?text=Insert+Demo+GIF+Here)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Key Features
+* **Zero-Latency Collaboration:** Direct laptop-to-laptop code syncing using WebRTC data channels, eliminating central server bottlenecks.
+* **Edge Computing Engine:** Boots a micro-operating system inside the browser using the WebContainer API and WebAssembly.
+* **Serverless Architecture:** 100% decentralized data flow. The signaling server is only used for the initial peer handshake, resulting in zero cloud hosting costs.
+* **Professional Workspace:** Integrated Monaco Editor (VS Code engine) and Xterm.js for a native terminal experience.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🏗️ System Architecture
+
+*(Note: Add the image of your Black Book architecture diagram to your repository folder and link it here)*
+![Architecture Diagram](./architecture-diagram.png)
+
+---
+
+## 🛠️ Tech Stack
+* **Frontend:** React.js, HTML5, CSS3
+* **Editor & Terminal:** @monaco-editor/react, Xterm.js
+* **Networking:** WebRTC, PeerJS (for initial signaling)
+* **Execution Environment:** WebContainer API (via WebAssembly)
+* **Build Tool:** Vite (configured with COOP/COEP headers for browser security isolation)
+
+---
+
+## 🚀 How to Run Locally
+
+If you want to test the peer-to-peer capabilities on your own machine, follow these steps:
+
+**1. Clone the repository**
+```bash
+git clone [https://github.com/yourusername/p2p-ide.git](https://github.com/yourusername/p2p-ide.git)
+cd p2p-ide
